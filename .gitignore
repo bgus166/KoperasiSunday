@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+data/
+server/src/scripts/loadRealNovember2026Data.ts
+*.log
+.DS_Store

@@ -1,7 +1,14 @@
 node_modules/
+.next/
+out/
 dist/
 .env
+.env*.local
 data/
 server/src/scripts/loadRealNovember2026Data.ts
 *.log
+*.tsbuildinfo
 .DS_Store
+next-env.d.ts
+__pycache__/
+*.pyc

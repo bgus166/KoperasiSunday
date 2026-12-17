@@ -1,0 +1,91 @@
+/* ==========================================================================
+   KOPERASI SUNDAY — 3-LAYER COLOR TOKEN SYSTEM
+   Ubah nilai di LAYER 1 untuk mengganti seluruh palet aplikasi secara serentak.
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+     LAYER 1: Brand & Palette Primitives
+     (Preset: Bright Fintech Lime — ubah --brand-primary ke #4DCA05 kapan saja
+      jika ingin kembali ke hijau neon v1)
+     ------------------------------------------------------------------------ */
+  --brand-primary: #B4E61C;
+  --brand-primary-hover: #A2D40F;
+  --brand-primary-text: #3F5E00;
+  --brand-dark: #0A0D0C;
+  --brand-dark-elevated: #1B2220;
+  --brand-secondary: #A9C29D;
+  --brand-secondary-hover: #97B48A;
+  --brand-tint: #F1F7E1;
+
+  --neutral-canvas: #F4F5F3;
+  --neutral-card: #FFFFFF;
+  --neutral-subtle: #F7F8F6;
+  --neutral-muted: #EFEFED;
+  --neutral-table-header: #ECEFED;
+  --neutral-border: #E8EAE6;
+  --neutral-input: #DDE1DA;
+  --neutral-scrollbar: #C6CFC9;
+  --neutral-muted-text: #656E6A;
+
+  /* Status Primitives */
+  --status-danger: #E02424;
+  --status-danger-soft: #FEF2F2;
+  --status-warning: #D97706;
+  --status-warning-soft: #FFFBEB;
+  --status-warning-text: #92400E;
+  --status-info: #0284C7;
+  --status-info-soft: #F0F9FF;
+  --status-info-text: #075985;
+  --status-success: #58B700;
+  --status-success-soft: #F2FAE6;
+  --status-success-text: #2C5E00;
+
+  /* ------------------------------------------------------------------------
+     LAYER 2: Semantic Tokens (shadcn/ui & Tailwind utilities)
+     ------------------------------------------------------------------------ */
+  --radius: 0.875rem;
+  --background: var(--neutral-canvas);
+  --foreground: var(--brand-dark);
+  --card: var(--neutral-card);
+  --card-foreground: var(--brand-dark);
+  --popover: var(--neutral-card);
+  --popover-foreground: var(--brand-dark);
+  --primary: var(--brand-primary);
+  --primary-foreground: var(--brand-dark);
+  --primary-hover: var(--brand-primary-hover);
+  --brand-emphasis: var(--brand-primary-text);
+  --secondary: var(--brand-secondary);
+  --secondary-foreground: var(--brand-dark);
+  --secondary-hover: var(--brand-secondary-hover);
+  --muted: var(--neutral-muted);
+  --muted-foreground: var(--neutral-muted-text);
+  --accent: var(--brand-tint);
+  --accent-foreground: var(--brand-dark);
+  --destructive: var(--status-danger);
+  --destructive-foreground: #FFFFFF;
+  --border: var(--neutral-border);
+  --input: var(--neutral-input);
+  --ring: var(--brand-dark);
+  --surface-subtle: var(--neutral-subtle);
+  --surface-table-header: var(--neutral-table-header);
+
+  /* Sidebar Dark Tokens (Dashboard Pengurus) */
+  --sidebar: var(--brand-dark);
+  --sidebar-elevated: var(--brand-dark-elevated);
+  --sidebar-foreground: #FFFFFF;
+  --sidebar-primary: var(--brand-primary);
+  --sidebar-primary-foreground: var(--brand-dark);
+  --sidebar-secondary-text: var(--brand-secondary);
+  --sidebar-accent: rgba(255, 255, 255, 0.08);
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: rgba(255, 255, 255, 0.1);
+
+  /* ------------------------------------------------------------------------
+     LAYER 3: Chart Tokens (Recharts via CSS var)
+     ------------------------------------------------------------------------ */
+  --chart-savings-principal: var(--brand-dark);
+  --chart-savings-mandatory: var(--brand-secondary);
+  --chart-loan-installment: var(--brand-primary);
+  --chart-alert: var(--status-danger);
+}
